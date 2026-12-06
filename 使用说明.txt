@@ -1,0 +1,17 @@
+﻿图视频识别 —— 本地图片 / 视频关键词打标
+
+双击「图视频识别.bat」打开界面（或直接运行「图视频识别.exe」）。
+命令行版：vtag.exe --check / vtag.exe --mode clip
+
+第一次用：
+  1) 把模型放进 models\ 目录（默认要 chinese-clip-vit-base-patch16 和 qwen2.5-vl-3b）
+  2) 双击打开界面，选素材文件夹 → 点「检查」→ 点「开始」
+
+运行组件（缺了会提示）：
+  1) Windows 10/11 64 位
+  2) WebView2 运行时（Win11 自带；Win10 可能要先装 MicrosoftEdgeWebview2Setup.exe）
+  3) Python 3.9+ 且装了 opencv（pip install opencv-python）—— 抽帧用
+  4) VC++ 运行库：本目录已带，删了就要自己装
+
+配置：config\config.ini（只有几项，路径全是相对的，换盘不用改）
+详细说明：docs\ 目录，从 docs\01-快速开始.md 看起
