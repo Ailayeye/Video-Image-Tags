@@ -38,24 +38,8 @@
 
 ---
 
-## 三步用起来
-
-```powershell
-cd D:\vtag
-
-# 1. 填视频目录（已经有值就跳过）
-notepad config\config.ini        # [paths] video_dir = 你的视频目录
-
-# 2. 自检
-.\build\vtag.exe --check
-
-# 3. 跑
-.\build\vtag.exe                  # 默认 clip 模式，全部视频
-notepad out\tags.csv              # 结果（Excel 直接开）
-
-# 产物目录跟模式绑定：clip → out\，vlm → out_vlm\，hybrid → out_hybrid\
-# 跑完会打一个「成功 N / 失败 N / 跳过 N」的汇总框；双击运行时窗口不会自己关
-```
+## 
+---
 
 模型与运行库下载 详细步骤见 **[docs/01-快速开始.md](docs/01-快速开始.md)**。
 
